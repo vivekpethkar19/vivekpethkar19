@@ -1,0 +1,28 @@
+{
+  "github_username": "vivekpethkar19",
+  "handle": "vivek",
+  "name": "Vivek Pethkar",
+  "tagline": "BCA Student · Aspiring AI & Generative AI Engineer · Cybersecurity Enthusiast",
+  "now": {
+    "role": "Final-Year BCA Student",
+    "where": "@ PCCOER"
+  },
+  "creating": "AI apps, automation, and cybersecurity tools for real-world problems.",
+  "stack": ["Python", "FastAPI", "SQL", "Supabase", "PostgreSQL", "JavaScript", "HTML & CSS", "Git & GitHub"],
+  "highlights": [
+    "Built CyberShield SOC for threat detection and incident response.",
+    "Integrated 697 MITRE ATT&CK Enterprise techniques.",
+    "Built REST APIs, auth, monitoring, and AI threat detection."
+  ],
+  "headline": "Final-Year BCA Student · Aspiring AI & Generative AI Engineer · Cybersecurity Enthusiast",
+  "links": {
+    "email": "",
+    "instagram": "",
+    "linkedin": "",
+    "x": "",
+    "youtube": "",
+    "website": ""
+  },
+  "heatmap": { "total": 365, "seed": 29, "end_date": "" },
+  "portrait": { "crop": "" }
+}
